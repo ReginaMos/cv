@@ -107,6 +107,10 @@
       "simonSays": {
         "title": "Simon Says Game",
         "desc": "Developed an interactive Simon Says memory game using vanilla JavaScript, HTML, and CSS without any frameworks. Implemented game logic, sequence generation, user input handling, and score tracking."
+      },
+      "Gatter": {
+        "title": "Gatter WordPress Redesign",
+        "desc": "Redesigned a WordPress website by modernizing its visual style, improving content structure and readability, and customizing the admin panel to make content management more intuitive and efficient."
       }
     },
     "titleAccent": "Projects"

@@ -4,6 +4,7 @@ import project3 from '../assets/projects/project3.png'
 import project4 from '../assets/projects/project4.png'
 import project5 from '../assets/projects/project5.png'
 import project6 from '../assets/projects/project6.png'
+import project7 from '../assets/projects/project7.png'
 import type en from '../i18n/locales/en.json'
 
 interface Project {
@@ -29,6 +30,13 @@ export const projectsData: Project[] = [
         image: project2,
         tags: ['HTML&CSS', 'JavaScript'],
         link: 'https://botanical-template.netlify.app/'
+    },
+    {
+        id: 7,
+        key: 'Gatter',
+        image: project7,
+        tags: ['WordPress', 'HTML&CSS', 'JavaScript'],
+        link: 'https://gatter.uz/',
     },
     {
         id: 3,

@@ -65,6 +65,11 @@ export const skillsArray: skillItem[] = [
         level: 70,
         category: SkillCategory.frontend
     },
+    {
+        name: "WordPress",
+        level: 75,
+        category: SkillCategory.frontend
+    },
 
     //backend
     {
